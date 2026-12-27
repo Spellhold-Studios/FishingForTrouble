@@ -130,8 +130,7 @@ END
 //---------------------------------------------------------
 // The orb has been retrieved
 //---------------------------------------------------------
-IF ~Global("ys_TalkedToAngharad","GLOBAL",2)
-    PartyHasItem("ysorb")~ THEN BEGIN 50
+IF ~PartyHasItem("ysorb")~ THEN BEGIN 50
 	SAY @2354
 	IF~~THEN REPLY @2387 GOTO 60
 	IF~~THEN REPLY @2388 GOTO 51
