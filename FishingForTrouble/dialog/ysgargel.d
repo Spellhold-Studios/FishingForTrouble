@@ -21,7 +21,7 @@ END
 //---------------------------------------------------------
 // Ghoulish
 //---------------------------------------------------------
-IF ~PartyHasItem("ysghoul1")
+IF ~Global("dai_TalkedToTanaari","GLOBAL",5)
 		Global("ysGargelGhoul","GLOBAL",0)~ THEN BEGIN 1000
 	SAY @3502
 	IF ~~ THEN
