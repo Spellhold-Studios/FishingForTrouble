@@ -292,8 +292,7 @@ END
 //---------------------------------------------------------
 //Athkatla, left to rot reaction
 //---------------------------------------------------------
-IF ~Global("dai_TalkedToCeinwen","GLOBAL",5)
-    Global("ys_CeinwenRot","GLOBAL",1)~ THEN BEGIN BLK400
+IF ~Global("dai_TalkedToCeinwen","GLOBAL",5)~ THEN BEGIN BLK400
 	SAY @1574
 	IF ~~ THEN REPLY @1575 GOTO BLK401
 END
