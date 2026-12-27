@@ -268,7 +268,7 @@ END
 //Retrieved the key - set the global trigger by area script in the tomb (PartyHasItem)
 //---------------------------------------------------------
 IF ~Global("dai_TalkedToTanaari","GLOBAL",3)
-	PartyHasItem("ysghoul1")~ THEN BEGIN 1000
+	PartyHasItem("ystankey")~ THEN BEGIN 1000
 	SAY @755
   IF ~~ THEN REPLY @756 GOTO LHTBLOCK300
   IF ~~ THEN REPLY @757 GOTO 1001
